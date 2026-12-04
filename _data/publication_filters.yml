@@ -18,6 +18,7 @@
       values:
         - Programming language with versions
         - Gradual typing
+        - Substractural/Coeffect types
         - Ownership typing
         - Effect handler
         - Meta-JIT
