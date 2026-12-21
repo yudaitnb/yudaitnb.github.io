@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-26'
+  last_updated: '2026-12-04'
 papers:
   rFnRl1gAAAAJ:4DMP91E08xMC:
     citations: 5
@@ -29,10 +29,6 @@ papers:
     citations: 0
     title: Language-Level Support for Multiple Versions for Software Evolution
     year: '2025'
-  rFnRl1gAAAAJ:TFP_iSt0sucC:
-    citations: 0
-    title: ICSME 2023
-    year: Unknown Year
   rFnRl1gAAAAJ:TQgYirikUcIC:
     citations: 0
     title: "Program Committee:\u2022 Andrey Terekhov (Chair) St. Petersburg State University\u2022 Alexandre Bergel University of Chile"
@@ -49,10 +45,6 @@ papers:
     citations: 1
     title: An Efficient Execution Mechanism on a GPU for Fine-Grained Parallel Programs With the Fork-Join Model
     year: '2025'
-  rFnRl1gAAAAJ:bEWYMUwI8FkC:
-    citations: 0
-    title: APSEC 2023 Program Committee
-    year: Unknown Year
   rFnRl1gAAAAJ:d1gkVwhDpl0C:
     citations: 13
     title: A Functional Programming Language with Versions
@@ -64,7 +56,7 @@ papers:
   rFnRl1gAAAAJ:iH-uZ7U-co4C:
     citations: 0
     title: An Empirical Study Toward Predicting Version-Incompatibility Hazards in Cargo
-    year: Unknown Year
+    year: '2026'
   rFnRl1gAAAAJ:j3f4tGmQtD8C:
     citations: 0
     title: "\u30C8\u30EC\u30FC\u30B7\u30F3\u30B0JIT\u30B3\u30F3\u30D1\u30A4\u30E9\u3092\u7528\u3044\u305F\u591A\u6BB5\u968E\u8A08\u7B97\u306E\u9AD8\u901F\u304B\u3064\u7C21\u6613\u306A\u5B9F\u884C\u65B9\u5F0F"
